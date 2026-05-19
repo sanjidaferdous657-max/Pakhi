@@ -1,0 +1,367 @@
+<style>
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .Totalbody {
+            width: 100%;
+            background-color: #ffffff;
+        }
+
+
+        /* -------- HEADER -------- */
+
+        .header {
+            width: 100%;
+            height: 70px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .menubar {
+            width: 1200px;
+            height: 70px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .menubar h1 {
+            font-family: "Dancing Script", cursive;
+            font-size: 32px;
+            font-weight: 700;
+            color: #7bc400;
+        }
+
+        .menubar ul {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menubar ul li a {
+            text-decoration: none;
+            color: #333333;
+            font-family: "Poppins", sans-serif;
+            font-size: 15px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #cccccc;
+            border-radius: 30px;
+            padding: 8px 18px;
+            gap: 10px;
+            width: 220px;
+        }
+
+        .search-box i {
+            color: #aaaaaa;
+            font-size: 14px;
+        }
+
+        .search-box input {
+            border: none;
+            outline: none;
+            font-family: "Poppins", sans-serif;
+            font-size: 14px;
+            color: #333333;
+            width: 160px;
+        }
+
+        .btn-contact {
+            font-family: "Poppins", sans-serif;
+            font-size: 14px;
+            color: #7bc400;
+            background-color: #ffffff;
+            border: 2px solid #7bc400;
+            width: 140px;
+            height: 42px;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+
+        /* -------- FORM SECTION -------- */
+
+        .form-section {
+            width: 100%;
+            background-color: #f5f5f5;
+            padding-top: 60px;
+            padding-bottom: 60px;
+            position: relative;
+            overflow: hidden;
+            min-height: 500px;
+        }
+
+        .form-wrapper {
+            width: 1200px;
+            margin: auto;
+        }
+
+        /* two fields side by side */
+        .field-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            width: 470px;
+        }
+
+        .input-group label {
+            font-family: "Poppins", sans-serif;
+            font-size: 13px;
+            color: #555555;
+        }
+
+        .input-group input {
+            height: 46px;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            padding-left: 15px;
+            font-family: "Poppins", sans-serif;
+            font-size: 14px;
+            color: #333333;
+            background-color: #ffffff;
+            outline: none;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        .input-group input:focus {
+            border-color: #7bc400;
+        }
+
+        /* message textarea */
+        .message-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            margin-bottom: 30px;
+            width: 960px;
+        }
+
+        .message-group label {
+            font-family: "Poppins", sans-serif;
+            font-size: 13px;
+            color: #555555;
+        }
+
+        .message-group textarea {
+            height: 130px;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            padding: 12px 15px;
+            font-family: "Poppins", sans-serif;
+            font-size: 14px;
+            color: #333333;
+            background-color: #ffffff;
+            outline: none;
+            resize: none;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .message-group textarea:focus {
+            border-color: #7bc400;
+        }
+
+        .btn-submit {
+            width: 200px;
+            height: 50px;
+            background-color: #7bc400;
+            color: #ffffff;
+            font-family: "Poppins", sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        /* parrots image fixed to right side */
+        .parrots-img {
+            position: absolute;
+            top: -20px;
+            right: -30px;
+            width: 500px;
+        }
+
+
+        /* -------- INFO CARDS -------- */
+
+        .cards-section {
+            width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+            padding-top: 50px;
+            padding-bottom: 80px;
+        }
+
+        .info-card {
+            flex: 1;
+            background-color: #ffffff;
+            border: 1px solid #eeeeee;
+            border-radius: 12px;
+            padding: 30px 25px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .info-card i {
+            font-size: 22px;
+            color: #7bc400;
+            margin-top: 4px;
+        }
+
+        .info-card h4 {
+            font-family: "Poppins", sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: #222222;
+            margin-bottom: 8px;
+        }
+
+        .info-card p {
+            font-family: "Poppins", sans-serif;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.7;
+        }
+
+
+        /* -------- FOOTER -------- */
+
+        .footer {
+            width: 100%;
+            background-color: #7bc400;
+            padding-top: 55px;
+            padding-bottom: 55px;
+        }
+
+        .footer-wrapper {
+            width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .footer-left {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 380px;
+        }
+
+        .footer-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .footer-item i {
+            color: #ffffff;
+            font-size: 16px;
+            margin-top: 3px;
+        }
+
+        .footer-item h4 {
+            font-family: "Poppins", sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 4px;
+        }
+
+        .footer-item p {
+            font-family: "Poppins", sans-serif;
+            font-size: 12px;
+            color: #e8f5c8;
+            line-height: 1.6;
+        }
+
+        .footer-middle {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .phone-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .phone-row i {
+            color: #ffffff;
+            font-size: 16px;
+        }
+
+        .phone-row h4 {
+            font-family: "Poppins", sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 3px;
+        }
+
+        .phone-row p {
+            font-family: "Poppins", sans-serif;
+            font-size: 12px;
+            color: #e8f5c8;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            width: 38px;
+            height: 38px;
+            background-color: rgba(255,255,255,0.25);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .social-icons a i {
+            color: #ffffff;
+            font-size: 15px;
+        }
+
+        .footer-right h2 {
+            font-family: "Dancing Script", cursive;
+            font-size: 60px;
+            font-weight: 700;
+            color: #ffffff;
+            opacity: 0.85;
+        }
+
+        .bottom-line {
+            width: 100%;
+            height: 1px;
+            background-color: #dddddd;
+        }
+
+    </style>
